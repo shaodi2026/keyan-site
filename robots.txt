@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://keyan.shaodi.com.cn/sitemap.xml
